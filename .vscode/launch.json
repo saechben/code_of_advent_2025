@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: solution.py",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/1/solution.py",
+      "cwd": "${workspaceFolder}/1",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
